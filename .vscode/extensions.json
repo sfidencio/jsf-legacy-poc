@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "vscjava.vscode-java-pack",
+        "redhat.vscode-community-server-connector",
+        "redhat.vscode-xml",
+        "vscjava.vscode-maven"
+    ]
+}

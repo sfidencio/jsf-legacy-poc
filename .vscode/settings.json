@@ -1,0 +1,16 @@
+{
+    "WhiteSource Advise.Diff.BaseBranch": "master",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.server.launchMode": "Standard",
+    "files.exclude": {
+        "**/.classpath": true,
+        "**/.project": true,
+        "**/.settings": true,
+        "**/.factorypath": true
+    },
+    "files.watcherExclude": {
+        "**/target/**": true
+    },
+    "java.format.settings.url": ".vscode/java-formatter.xml"
+}
